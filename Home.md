@@ -1,6 +1,6 @@
 Welcome to the dronekit-python wiki!
 
-　　概要
+　　概要  
 　
 　DroneKit-Python（旧DroneAPI-Python）には、DroneKitのPython言語実装が含まれています。
 
